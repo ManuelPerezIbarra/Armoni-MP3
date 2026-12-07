@@ -6,7 +6,7 @@ Reproductor de música y vídeo para Android, con modos MP3 y MP4, interfaz mode
 
 **[Descargar Armoni para Android](https://github.com/ManuelPerezIbarra/Armoni-MP3/releases/latest/download/Armoni-MP3.apk)**
 
-Necesita Android 11 o posterior y un dispositivo ARM64. La versión 1.2.99 ocupa 297,21 MB (283,44 MiB). Se recomienda descargarla por Wi-Fi.
+Necesita Android 11 o posterior y un dispositivo ARM64. La versión 1.2.100 ocupa 297,21 MB (283,44 MiB). Se recomienda descargarla por Wi-Fi.
 
 Abre el APK descargado e instálalo. Android puede pedir que autorices la instalación desde el navegador o desde Archivos. No necesitas una cuenta de GitHub. Si ya tienes Armoni, instala encima de la versión anterior para conservar la biblioteca y los ajustes.
 
@@ -14,9 +14,20 @@ Abre el APK descargado e instálalo. Android puede pedir que autorices la instal
 
 Elige una carpeta del almacenamiento del teléfono o crea una con el nombre que quieras. Pulsa «Usar esta carpeta» y «Permitir». Armoni prepara automáticamente sus subcarpetas. El aviso de privacidad que Android muestra en la raíz del almacenamiento no impide seleccionar una subcarpeta.
 
-La versión 1.2.99 retira la exigencia de un nombre y una ubicación exactos, conserva el permiso concedido y permite reintentar la preparación sin crear otra carpeta. Si una versión anterior dejó un permiso reconocido, puede recuperarlo. La comprobación en el Xiaomi 17 donde se notificó el fallo sigue pendiente.
+La versión 1.2.99 retira la exigencia de un nombre y una ubicación exactos, conserva el permiso concedido y permite reintentar la preparación sin crear otra carpeta. Si una versión anterior dejó un permiso reconocido, puede recuperarlo. El usuario ha confirmado que ya puede autorizar la carpeta del Xiaomi 17.
 
 Desde la versión 1.2.98 no se solicita acceso a las notificaciones de otras aplicaciones. Si Play Protect bloqueó la 1.2.97, descarga el archivo nuevo. Mantén Play Protect activado; si vuelve a bloquearlo, comunica el texto exacto del aviso.
+
+## Importar desde Spotify
+
+En Ajustes → Importar colección → Importar de Spotify:
+
+1. Pulsa «Obtener mis listas de Spotify». En [Exportify](https://exportify.app/), entra con tu cuenta de Spotify y pulsa «Exportar todo» / Export All.
+2. Vuelve a Armoni, pulsa «Elegir archivo descargado de Spotify» y selecciona el ZIP o CSV de Descargas. No hace falta descomprimirlo.
+
+Armoni importa las listas y ofrece descargar juntas las canciones que falten. Las exportaciones contienen referencias a canciones, no sus archivos de audio. Los índices «Biblioteca musical» o «Todas las canciones» de la carpeta Colecciones describen tu biblioteca de Armoni; no son una exportación de Spotify. La versión 1.2.100 los reconoce y ayuda a elegir el archivo correcto.
+
+Exportify es el nombre del servicio gratuito complementario. El acceso a Spotify y la selección del archivo requieren la intervención del usuario; abrir la web no significa que la importación ya haya terminado.
 
 ## Identificar música
 
