@@ -6,7 +6,7 @@ Reproductor de música y vídeo para Android, con modos MP3 y MP4, interfaz mode
 
 **[Descargar Armoni para Android](https://github.com/ManuelPerezIbarra/Armoni-MP3/releases/latest/download/Armoni-MP3.apk)**
 
-Necesita Android 11 o posterior y un dispositivo ARM64. La versión 1.2.100 ocupa 297,21 MB (283,44 MiB). Se recomienda descargarla por Wi-Fi.
+Necesita Android 11 o posterior y un dispositivo ARM64. La versión 1.2.101 ocupa 297,24 MB (283,47 MiB). Se recomienda descargarla por Wi-Fi.
 
 Abre el APK descargado e instálalo. Android puede pedir que autorices la instalación desde el navegador o desde Archivos. No necesitas una cuenta de GitHub. Si ya tienes Armoni, instala encima de la versión anterior para conservar la biblioteca y los ajustes.
 
@@ -32,6 +32,12 @@ Exportify es el nombre del servicio gratuito complementario. El acceso a Spotify
 ## Identificar música
 
 La oreja aparece sin tachar y en rojo si falta Shazam. Al pulsarla, ofrece instalarlo o abrirlo. Identifica la canción allí y pulsa Compartir → Armoni. Armoni prepara la búsqueda de esa canción en MP3 o MP4, sin iniciar una descarga automáticamente y sin leer notificaciones de otras aplicaciones.
+
+## Android Auto
+
+La versión 1.2.101 incorpora la biblioteca de música y audiolibros para Android Auto: canciones, artistas, álbumes, géneros, carpetas, listas, favoritos e historial; portadas disponibles; anterior/siguiente de canción y de capítulo; continuación del audiolibro desde el punto guardado.
+
+El APK firmado ha superado 288 comprobaciones en Android de conexión, biblioteca, portadas y reproducción. La prueba en el coche físico está pendiente. La disponibilidad de aplicaciones instaladas fuera de Google Play depende de la configuración de Android Auto.
 
 ## Actualizaciones
 
